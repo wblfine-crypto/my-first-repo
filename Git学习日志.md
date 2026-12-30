@@ -263,6 +263,21 @@ a107322 docs: 补充个人信息并修正章节引用
 
 仓库公开地址：**https://github.com/wblfine-crypto/my-first-repo**
 
+### 5. GitHub 页面截图
+
+![GitHub 仓库首页](图片/1_GitHub仓库首页.jpg)
+
+仓库首页可以看到 `README.md`、`Git学习日志.md`、`remote-note.md` 三个文件以及 7 次提交。
+
+![GitHub 提交记录](图片/2_GitHub提交记录.jpg)
+
+提交记录中可以看到在 GitHub 端新建 `remote-note.md` 的提交 `21f6f6d`，以及之后本地同步并 push 的提交。
+
+![remote-note.md 文件](图片/3_remote-note文件.jpg)
+
+`remote-note.md` 是先在 GitHub 端创建、再用 `git pull` 拉回本地的文件。
+
+
 ## 七、遇到的问题与解决办法
 
 1. **网络不稳定，git fetch/pull 偶尔报 TLS connect error 或 EOF**
@@ -284,3 +299,4 @@ a107322 docs: 补充个人信息并修正章节引用
 ## 八、学习总结
 
 这次练习完整走通了“本地修改 → git add 暂存 → git commit 提交 → git remote add 关联 → git push 推送 → 远程新建文件 → git fetch 查看落后状态 → git pull 拉取合并 → 再次提交和 push”的流程。我理解了 Git 的提交先保存在本地 `.git` 中，每次提交都是当时文件状态的快照；GitHub 上的远程仓库与本地仓库相互独立，不会自动同步，必须通过 push 上传本地提交、通过 pull 拉取远程更新。以后写代码时，应该先 `git status` 和 `git diff` 看清改动，再提交；遇到 push 被拒绝时先 pull 而不是强推；提交说明要简洁写清楚这次做了什么。
+
