@@ -17,5 +17,7 @@
 - [x] 初始化本地仓库（main 分支）
 - [x] 第一次修改、暂存、提交
 - [x] 第二次修改 README 并提交
-- [ ] 关联 GitHub 远程仓库并 push
-- [ ] 在 GitHub 网页修改文件，再用 pull 拉回本地
+- [x] 关联 GitHub 远程仓库并 push
+- [x] 在 GitHub 端修改文件，再用 pull 拉回本地
+
+仓库地址：https://github.com/wblfine-crypto/my-first-repo
