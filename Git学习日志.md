@@ -267,7 +267,7 @@ a107322 docs: 补充个人信息并修正章节引用
 
 ![GitHub 仓库首页](图片/1_GitHub仓库首页.jpg)
 
-仓库首页可以看到 `README.md`、`Git学习日志.md`、`remote-note.md` 三个文件以及 7 次提交。
+仓库首页截图时可以看到 `README.md`、`Git学习日志.md`、`remote-note.md` 三个文件以及当时最新的 7 次提交。
 
 ![GitHub 提交记录](图片/2_GitHub提交记录.jpg)
 
